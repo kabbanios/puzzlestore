@@ -147,7 +147,6 @@ images: [
 "Images/s2.jpg",
 "Images/s3.jpg",
 "Images/s4.jpg",
-"Images/s5.jpg"
 ]
 },
 {
