@@ -292,9 +292,9 @@ Puzzle..قطعة بتكمل ستايلك ❤️`,
     ],
     images: [
         "Images/p1.jpg",
-        "Images/p2.jpg",
-        "Images/p3.jpg",
         "Images/p4.jpg",
+        "Images/p3.jpg",
+        "Images/p2.jpg",
         "Images/p5.jpg"
     ]
 },
